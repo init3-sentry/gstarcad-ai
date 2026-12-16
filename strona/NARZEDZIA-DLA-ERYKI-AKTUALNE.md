@@ -1,9 +1,12 @@
 # Narzedzia na strone - LISTA AUTOMATYCZNA (dla Eryki)
 
-> **Aktualizowane automatycznie z NARZEDZIA.md.** Zerkaj tu **raz dziennie**. Ostatnia aktualizacja: **2026-12-16**.
+> **Aktualizowane automatycznie z NARZEDZIA.md.** Zerkaj tu **raz dziennie**. Ostatnia aktualizacja: **2026-12-17**.
 > Regula: **na strone idzie tylko ✅.** 🟡 = jeszcze nie obiecuj (moze sie zmienic). **NIE edytuj tego pliku recznie** — zrodlem jest `NARZEDZIA.md`.
 
-Gotowych na strone: **40** | w testach: **42** | poza strona (w budowie/wycofane/wstrzymane): **15**
+## 🔔 Co sie zmienilo od ostatniego razu
+- + NOWE: GSAI_STAKE (🟡 w testach (jeszcze nie))
+
+Gotowych na strone: **40** | w testach: **43** | poza strona (w budowie/wycofane/wstrzymane): **15**
 
 ## 🔴 Wstrzymane — nie obiecywac, nawet jako wkrotce
 
@@ -92,6 +95,7 @@ Narzedzie jest zdjete klientowi na wszystkich rynkach: nie ma kafelka, nie ma go
 - `GSAI_SCHRON` — Wymagania dla schronu i ukrycia wg rozporządzenia o budowlach ochronnych. Po wskazaniu zamkniętej polilinii strefy (jednostka rysunku mm/cm/m), kategorii budowli (nieznana, U1–U3, S1–S3), pojemności całej budowli i liczby osób w strefie narzędzie sprawdza na rysunku tylko pole (1 m² na osobę, § 6 ust. 2: OK albo ZA MAŁO POWIERZCHNI) i wypisuje wymagania do spełnienia w projekcie: strefy ochronne (§ 10 ust. 3), wyjścia ze strefy (§ 13), szyb wyjścia zapasowego (§ 22), wejścia i przedsionek (§ 14), drzwi (§ 19), schody (§ 15), drogi komunikacyjne (§ 20), wysokości i strefy funkcjonalne (§ 23–24); na końcu wyniku lista wymagań spoza zakresu. Wymagań nie porównuje z tym, co narysowano. Podstawa: rozp. MSWiA z 4.11.2025 (Dz.U. 2025 poz. 1548) + ust. z 5.12.2024 o ochronie ludności (Dz.U. 2024 poz. 1907).
 - `GSAI_SIATKA_KRZYZY` — Siatka krzyży: krzyże siatki kwadratów z opisem współrzędnych X= (poziomo) i Y= (pionowo) w PL-2000 / PL-1992 (rozpoznanie po współrzędnych); skala 1:500 domyślnie, odstęp w mm na papierze, obszar z dwóch narożników albo zamkniętej polilinii, opisy [Wszystkie/Zaznacz/Brak] (od 19.11 „Zaznacz” zamiast „Wskaż” — skrót W nie bierze już Wszystkie); całość w jednej grupie (Kulik, panel/14).
 - `GSAI_SKARPA` — Oznaczenia skarpy między górnym a dolnym zarysem — kreski długie/krótkie na przemian, rozstaw kresek wpisywany przy poleceniu (skali rysunku narzędzie nie czyta); zarysy = dowolne krzywe (linia/polilinia/łuk). Działa też na pliku otwartym ponownie (odczyt zarysów native-first + jawne rzutowanie — 2026-09-18, build 260827). Wniosek klienta (P. Szczepański).
+- `GSAI_STAKE` — Przygotowanie do tyczenia: jednym przebiegiem przygotowuje rysunek projektanta do kontrolera polowego — MLINE na oś (opcjonalnie krawędzie ze stylu), SPLINE i ELLIPSE na polilinie z łukami w zadanej tolerancji, POLYLINE 2D/3D na LWPOLYLINE (opcjonalnie punkty z wysokościami Z≠0), bloki rozbijane rekurencyjnie (atrybuty na tekst), HATCH na obrys / usunięcie / bez zmian, MTEXT na TEXT, elewacja i grubość zerowane (POINT zachowuje Z); warstwy, kolory i rodzaje linii zachowane; okno z opcjami (zapamiętywane), jedno Ctrl+Z, raport (zgłoszenie klienta ZG-0170, geodeta).
 - `GSAI_START` — Okno Ai Powertools: polecenie wpisane ręcznie otwiera dokowane okno (panel .NET), to samo co przycisk na wstążce; okno startowe Tk tylko awaryjnie, gdy komendy GSAI_PANEL w sesji brak, albo poleceniem GSAI_START_TK. Wybór po rejestracji komendy w procesie, nie po znaczniku pliku. Komunikat o niewstałym oknie odsyła do GSAI_START. Infrastruktura (bootstrap), nie narzędzie na stronę.
 - `GSAI_SYMBOLE` — Biblioteka symboli: wstawia symbole z katalogu plików DWG jako bloki, kategorie z podfolderów, wyszukiwanie, opisy, import pliku, eksport i import CSV, katalog własny albo folder biura
 - `GSAI_TRASA` — Wskaż polilinię przyłącza → wykaz przeciętych działek (obrysy + numery) w rysunku.
